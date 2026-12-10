@@ -4,7 +4,6 @@ Projektna dokumentacija informacionog sistema koji uz pomoć umjetne inteligenci
 
 Timski projekat iz predmeta **Osnove informacionih sistema**, Elektrotehnički fakultet Univerziteta u Sarajevu, 2025.
 
-📄 **[Pročitaj dokumentaciju (PDF)](OIS_HeartFlow.pdf)**
 
 ## Sadržaj dokumentacije
 
